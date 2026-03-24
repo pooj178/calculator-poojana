@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Environment variables
+.env
+
+# Django stuff
+*.log
+db.sqlite3
+
+# Migrations (optional)
+*/migrations/*
+!*/migrations/__init__.py
+
+# Static & media (optional)
+media/
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
